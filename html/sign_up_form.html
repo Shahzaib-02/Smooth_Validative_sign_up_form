@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> Sign Up Form</title>
+  <link rel="stylesheet" href="../css/form.css">
+  <style>
+   
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Sign Up</h2>
+    <form id="signupForm">
+      
+      <div class="input-group">
+        <label for="name"> Name</label>
+        <input type="text" id="name" required />
+        <small class="error" id="nameError"></small>
+      </div>
+
+      <div class="input-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" required />
+        <small class="error" id="emailError"></small>
+      </div>
+
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" required />
+        <small class="error" id="passwordError"></small>
+      </div>
+
+      <div class="input-group">
+        <label for="confirmPassword">Confirm Password</label>
+        <input type="password" id="confirmPassword" required />
+        <small class="error" id="confirmPasswordError"></small>
+      </div>
+
+      <button type="submit">Sign Up</button>
+    </form>
+  </div>
+
+  <script src="../js/form.js"> </script>
+</body>
+</html>
